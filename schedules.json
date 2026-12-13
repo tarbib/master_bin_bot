@@ -1,0 +1,38 @@
+{
+  "44117-1": {
+    "name": "Saint-André-des-Eaux",
+    "collection_deadline_hour": 7,
+    "reminder_hour": 19,
+    "collections": [
+      {
+        "type": "general",
+        "label": "Ordures ménagères 🗑️",
+        "weekday": 0
+      },
+      {
+        "type": "recycling",
+        "label": "Recyclage ♻️",
+        "weekday": 0,
+        "every_two_weeks": true,
+        "reference_date": "2025-01-06"
+      }
+    ]
+  },
+  "44600-1": {
+    "name": "Saint-Nazaire Centre",
+    "collection_deadline_hour": 8,
+    "reminder_hour": 20,
+    "collections": [
+      {
+        "type": "general",
+        "label": "Ordures ménagères 🗑️",
+        "weekday": 1
+      },
+      {
+        "type": "recycling",
+        "label": "Recyclage ♻️",
+        "weekday": 3
+      }
+    ]
+  }
+}

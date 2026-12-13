@@ -1,0 +1,8 @@
+services:
+  bin_bot:
+    image: ghcr.io/tarbib/master_bin_bot:latest
+    container_name: bin_reminder_bot
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/app/data
